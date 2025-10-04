@@ -11,6 +11,11 @@ public class Main {
         System.out.print("esta linea solo usa print sin ln ");
         System.out.println("esta linea saldra junto a la anterior solo uso print sin ln");
 
+        System.out.print("Comenzando a crear proyecto moni   ");
+        System.out.println(" ha sido muy engorrosos llegar hasta aqui ");
+        System.out.println("Lo mas complicado hasta ahora ha sido configurar el GIT ");
+        System.out.println("voy a continuar espero ,seguir avanzando");
+
 
 
 
